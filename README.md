@@ -1,4 +1,4 @@
-# 👋 Hi, I'm John Neo Lopez
+# 👋 Hi, I am
 
 ```text
        ██╗ ██████╗ ██╗  ██╗███╗   ██╗    ███╗   ██╗███████╗ ██████╗
@@ -128,56 +128,6 @@ A polished platform focused on services, online presence, and converting visitor
 - **Tech:** Modern web development, responsive design, lead-generation UX
 - **Focus:** Services, conversion, mobile-first experience
 
----
-
-## 💼 Work Experience
-
-### **Project Manager / Developer** — Ventures52
-*June 2025 – Present*
-
-Leading strategic technical initiatives:
-- 🎯 **Full-stack development** with modern React, TypeScript, and backend technologies
-- 📋 **Project management** — scope planning, timeline estimation, team coordination
-- 🤖 **AI integration** — leveraging Claude AI and LLMs for enhanced features
-- 👥 **Technical leadership** — mentoring developers and ensuring code quality
-- 🚀 **Strategic delivery** — balancing technical excellence with business objectives
-
----
-
-### **Project Manager / Developer** — TWT GROUP REP INC OFC (RIOT Staffing)
-*June 2025 – Present*
-
-Leading **5-person intern team** building production systems:
-- 🎯 **Full-stack timekeeping app** with integrated payroll and leave management systems
-- **Tech Stack:** React, TypeScript, MySQL, Express.js
-- 📋 **Project lifecycle management:** Requirements through deployment
-- 👨‍💼 **Team leadership:** Mentoring junior developers on best practices
-- 🚀 **Delivery:** On-time project completion with quality assurance
-
----
-
-### **Instructor I (Part-time)** — Gordon College
-*August 2025 – Present*
-
-Teaching and mentoring the next generation of computer scientists:
-- 📚 **Structured lectures** on computer architecture, memory systems, and hardware fundamentals
-- 🚀 **Modern web development:** React frontend with Laravel backend
-- 🔧 **Hands-on projects:** Arduino, Proteus simulation, embedded systems
-- 💡 **Curriculum design:** Bridging hardware and software concepts
-- 👥 **Student mentorship:** Guiding aspiring engineers in real-world practices
-
----
-
-### **Back Office Support & Dispatcher** — Freedom Trans USA
-*Aug 2024 – May 2026*
-
-Maintained operations and logistics:
-- 📝 Driver log updates and compliance tracking
-- 📋 Paperwork flow management and coordination
-- ✅ Scheduling and accounting requirements verification
-- 💼 Multi-site operations support
-
----
 
 ## 📜 Education & Certifications
 
@@ -202,7 +152,7 @@ Maintained operations and logistics:
 |----------|--------|
 | **Frontend** | React 19, Next.js, TypeScript, TailwindCSS, Bootstrap, Vite, TanStack Router |
 | **Backend** | Node.js, Express.js, PHP, Python, Firebase, Supabase, MySQL |
-| **AI & ML** | Claude AI, ChatGPT, LLM integration, Machine Learning, LSTM, TensorFlow |
+| **AI & ML** | Claude AI & Claude Code, ChatGPT & Codex,  LLM integration, Machine Learning, LSTM, TensorFlow |
 | **Project Management** | Jira, Agile/Scrum, team leadership, timeline estimation, risk management |
 | **DevOps** | Vercel, DigitalOcean, Netlify, Git/GitHub, CI/CD |
 | **Soft Skills** | Team leadership, problem-solving, mentoring, communication, adaptability |
