@@ -1,17 +1,28 @@
 # 👋 Hi, I'm John Neo Lopez
 
+```text
+       ██╗ ██████╗ ██╗  ██╗███╗   ██╗    ███╗   ██╗███████╗ ██████╗
+       ██║██╔═══██╗██║  ██║████╗  ██║    ████╗  ██║██╔════╝██╔═══██╗
+       ██║██║   ██║███████║██╔██╗ ██║    ██╔██╗ ██║█████╗  ██║   ██║
+  ██   ██║██║   ██║██╔══██║██║╚██╗██║    ██║╚██╗██║██╔══╝  ██║   ██║
+  ╚█████╔╝╚██████╔╝██║  ██║██║ ╚████║    ██║ ╚████║███████╗╚██████╔╝
+   ╚════╝  ╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═══╝    ╚═╝  ╚═══╝╚══════╝ ╚═════╝
+
+                    JOHN NEO LOPEZ  //  JOHNNEO
+```
+
 <div align="center">
 
 **AI-Native Full Stack Developer • Project Manager • Tech Educator**
 
 Building the future of tech, one line of code at a time.
 
-[📧 johnneomanuel@gmail.com](mailto:johnneomanuel@gmail.com) • [💼 LinkedIn](https://www.linkedin.com/in/johnneomlpz/) • [📱 +63 094 7421 7919](tel:+639047421719) • [🌍 Olongapo City, PH](#)
+[📧 johnneomanuel@gmail.com](mailto:johnneomanuel@gmail.com) • [💼 LinkedIn](https://www.linkedin.com/in/johnneomlpz/) • [🌐 Portfolio](https://johnneo-portfolio.netlify.app/) • [📱 +63 094 7421 7919](tel:+639047421719)
 
 ---
 
 [![📍 Olongapo City, Zambales, Philippines](https://img.shields.io/badge/📍-Olongapo%20City%2C%20Zambales%2C%20Philippines-blue?style=flat-square&labelColor=1f6feb)](mailto:johnneomanuel@gmail.com)
-[![🚀 Project Manager / Developer @ Ventures52](https://img.shields.io/badge/🚀-Project%20Manager%20/%20Developer%20%40%20Ventures52-success?style=flat-square&labelColor=238636)](mailto:johnneomanuel@gmail.com)
+[![🚀 Project Manager / Developer @ Ventures52](https://img.shields.io/badge/🚀-Project%20Manager%20/%20Developer%20%40%20Ventures52-success?style=flat-square&labelColor=238636)](https://ventures52.com)
 [![💬 Open to Opportunities](https://img.shields.io/badge/💬-Open%20to%20Opportunities-brightgreen?style=flat-square&labelColor=238636)](mailto:johnneomanuel@gmail.com)
 
 </div>
@@ -81,64 +92,41 @@ I specialize in building production-grade applications using cutting-edge techno
 
 ## 🎯 Featured Projects
 
-### 🦅 [Agilearn](https://github.com/azialah/agilearn) — School Management Platform
-**Modern LMS with Awwwards-Inspired Design**
+### 🦅 [Agilearn](https://agilearn.vercel.app)
+**Modern learning management platform**
 
-A feature-rich learning management system for teachers and administrators with beautiful, award-inspired animations.
-- **Tech Stack:** React 19, TypeScript, Vite, Supabase, TailwindCSS, Vercel
-- **Features:** Grade sheets, attendance management, teaching modules, cloud storage, animated UI
-- **Live:** [agilearn.vercel.app](https://agilearn.vercel.app)
-
----
-
-### 🤖 [AI-Integrated Smart Hiring Platform](https://github.com/azialah/ai-integrated-smart-hiring-platform)
-**Agentic AI Job Application System**
-
-Built during a **24-hour hackathon**, this Next.js-powered platform uses Claude AI to revolutionize job applications in logistics and shipping.
-- **Tech Stack:** Next.js 14, TypeScript, React 18, Claude Agentic AI, TailwindCSS
-- **Features:** Intelligent job matching, AI-powered candidate screening, industry-specific workflows
-- **Live:** [ai-integrated-smart-hiring-platform.netlify.app](https://ai-integrated-smart-hiring-platform.netlify.app/)
-- **License:** MIT
+A modern LMS for teachers and administrators with a fast, polished, and responsive experience.
+- **Tech:** React 19, TypeScript, Vite, Supabase, TailwindCSS
+- **Focus:** Grade sheets, attendance, teaching modules, cloud storage
+- **Source:** [github.com/azialah/agilearn](https://github.com/azialah/agilearn)
 
 ---
 
-### 📅 [PlanItFamIt](https://github.com/azialah/PlanItFamIt_TeamCODEXIA) — AI-Powered Wellness Companion
-**Team CODEXIA Thesis Project**
+### 🏢 [Riot Staffing](https://riotstaffing.com)
+**Workforce and staffing operations platform**
 
-Comprehensive wellness platform combining LSTM-based predictions, AI chatbot, and appointment scheduling.
-- **Tech Stack:** React, Firebase, DigitalOcean, Machine Learning (LSTM), Generative AI
-- **Features:** AI chatbot, ovulation tracking via ML, appointment system, educational content
-- **Live:** [planitfamit.com](https://planitfamit.com/)
-- **Recognition:** Recognized thesis project at Gordon College
+A production-focused timekeeping and payroll system supporting operations and workforce management.
+- **Tech:** React, TypeScript, Express.js, MySQL
+- **Focus:** Timekeeping, payroll workflows, leave management, team operations
 
 ---
 
-### 📊 [MyDTR - ALS Time Record Keeping](https://github.com/azialah/MyDTR-ALS-Time-Record-Keeping)
-**Attendance & Timekeeping System for Educators**
+### 🚀 [Ventures52](https://ventures52.com)
+**Venture advisory and marketing platform**
 
-Full-stack application for Alternative Learning System (ALS) teachers to streamline attendance tracking.
-- **Tech Stack:** React, Firebase, TypeScript, Express
-- **Features:** Real-time attendance tracking, leave management, automated reports, multi-user support
-- **Impact:** Community project serving ALS educators in Olongapo
-
----
-
-### 🏢 [Ventures52 Marketing Site](https://github.com/azialah/ventures52)
-**Venture Advisory Marketing Website**
-
-Modernized website for Ventures52, replacing legacy platform with cutting-edge build.
-- **Tech Stack:** React 19, TypeScript, Vite, TanStack Router, TailwindCSS
-- **Features:** Lightning-fast performance, contact management, responsive design
-- **Live:** [ventures52.vercel.app](https://ventures52.vercel.app)
+A modern, high-performance website for Ventures52 with a responsive, conversion-focused experience.
+- **Tech:** React 19, TypeScript, Vite, TanStack Router, TailwindCSS
+- **Focus:** Business growth, venture advisory, marketing, contact management
+- **Source:** [github.com/azialah/ventures52](https://github.com/azialah/ventures52)
 
 ---
 
-### 🎮 [Birdie Quest](https://github.com/azialah/birdie-quest)
-**Face-Tracking Interactive Game**
+### 💼 [Work With Sonny](https://workwithsonny.com)
+**Digital services and lead-generation platform**
 
-Innovative **Flappy Bird-inspired game** using face tracking for gameplay.
-- **Tech Stack:** Pygame, OpenCV, MediaPipe
-- **Features:** Real-time nose tracking via webcam, head movement-based control, interactive mechanics
+A polished platform focused on services, online presence, and converting visitors into qualified opportunities.
+- **Tech:** Modern web development, responsive design, lead-generation UX
+- **Focus:** Services, conversion, mobile-first experience
 
 ---
 
@@ -191,19 +179,6 @@ Maintained operations and logistics:
 
 ---
 
-## 🏆 Key Achievements
-
-✨ **AI-native approach** — Leveraging Claude AI and modern LLMs in production applications  
-🚀 **Deployed 5+ systems** reaching educators, students, and businesses  
-🤖 **Integrated cutting-edge AI/ML** into real-world solutions  
-⏰ **Delivered under extreme pressure** — 24-hour hackathons, 3-week launches  
-🌟 **Community impact** through education-focused, civic tech, and healthcare projects  
-📊 **Managed complex teams** with up to 7-member development groups  
-🏅 **Recognized thesis project** at Gordon College with innovative ML/AI implementation  
-💡 **Continuous learner** — Always adopting new technologies and best practices
-
----
-
 ## 📜 Education & Certifications
 
 ### **Degree Programs**
@@ -238,7 +213,7 @@ Maintained operations and logistics:
 
 <div align="center">
 
-**📧 [johnneomanuel@gmail.com](mailto:johnneomanuel@gmail.com)** • **💼 [LinkedIn](https://www.linkedin.com/in/johnneomlpz/)** • **🐙 [GitHub](https://github.com/azialah)** • **📱 [+63 0947 421 7919](tel:+639047421719)**
+**📧 [johnneomanuel@gmail.com](mailto:johnneomanuel@gmail.com)** • **💼 [LinkedIn](https://www.linkedin.com/in/johnneomlpz/)** • **🌐 [Portfolio](https://johnneo-portfolio.netlify.app/)** • **🐙 [GitHub](https://github.com/azialah)** • **📱 [+63 0947 421 7919](tel:+639047421719)**
 
 **Olongapo City, Zambales, Philippines**
 
