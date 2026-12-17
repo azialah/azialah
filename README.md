@@ -20,12 +20,6 @@ Building the future of tech, one line of code at a time.
 
 </div>
 
----
-
-<div align="center">
-  <img src="./assets/ascii-donut.gif" alt="Large rotating line-art ASCII donut" width="520">
-  <img src="./assets/ascii-small-donut.gif" alt="Small rotating line-art ASCII donut" width="220">
-</div>
 
 ## 🚀 About Me
 
